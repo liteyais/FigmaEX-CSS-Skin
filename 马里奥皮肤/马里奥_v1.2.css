@@ -7,6 +7,9 @@ body .FigmaExApp .ExBar, body[data-preferred-theme=dark] .FigmaExApp .ExBar {
   border: 2px solid #5D2D32;
   padding-bottom: 18px;
 }
+
+
+
 /*整体鼠标经过*/
 body .FigmaExApp .ExBar:hover {}
 /* =====整体-结束===== */
